@@ -1,0 +1,104 @@
+id,name,imageUrl,local_image_path,Type,Category,Protection,Effects,Weight,Price
+1,Alder Folk Boots,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Alder Folk boots.png,images\armors\alder_folk_boots.png,,,,,0.0,0
+2,Angrenian Cuirass,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Angrenian cuirass.png,images\armors\angrenian_cuirass.png,,,,,0.0,0
+3,Ard Skellig Aketon,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Ard Skellig aketon.png,images\armors\ard_skellig_aketon.png,,,,,0.0,0
+4,Ard Skellige Aketon,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Ard_Skellige_aketon.png,images\armors\ard_skellige_aketon.png,,,,,0.0,0
+5,Assassin Gauntlets,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/assassin_gauntlets.png,images\armors\assassin_gauntlets.png,,,,,0.0,0
+6,Assassin's Trousers,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/assassins_trousers.png,images\armors\assassins_trousers.png,,,,,0.0,0
+7,Assault Gauntlets,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/assault-gauntlets.png,images\armors\assault_gauntlets.png,,,,,0.0,0
+8,Axeman Boot,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/axeman_boot.png,images\armors\axeman_boot.png,,,,,0.0,0
+9,Axeman's Trousers,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/axemans_trousers.png,images\armors\axemans_trousers.png,,,,,0.0,0
+10,Axemen Gauntlets,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/axemen_gauntlets.png,images\armors\axemen_gauntlets.png,,,,,0.0,0
+11,Bath Towel,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/bath_towel.png,images\armors\bath_towel.png,Chest,Special,1,No protection whatsoever,0.5,1
+12,Belhaven Brigandine,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Belhaven brigandine.png,images\armors\belhaven_brigandine.png,Chest,Common,60-73,,7.0,480
+13,Bounty Hunter'S Gambeson,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Bounty hunter's gambeson.png,images\armors\bounty_hunter's_gambeson.png,,,,,0.0,0
+14,Bounty Hunter's Gambeson,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Bounty_hunter_gambeson.png,images\armors\bounty_hunter_gambeson.png,,,,,0.0,0
+15,Campaigner Boot,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/campaigner_boot.png,images\armors\campaigner_boot.png,,,,,0.0,0
+16,Cavalry Boot,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/cavalry_boot.png,images\armors\cavalry_boot.png,,,,,0.0,0
+17,Cavalry Gauntlets,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/cavalry_gauntlets.png,images\armors\cavalry_gauntlets.png,,,,,0.0,0
+18,Cavalry Trousers,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/cavalry_trousers.png,images\armors\cavalry_trousers.png,,,,,0.0,0
+19,Master Cavalry Trousers,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/cavalry_trousers_master.png,images\armors\cavalry_trousers_master.png,,,,,0.0,0
+20,Cidarian Gambeson,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Cidarian gambeson.png,images\armors\cidarian_gambeson.png,Chest,Common,55-67,,7.0,400
+21,Elegant Skellige Shirt,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Elegant Skellige shirt.png,images\armors\elegant_skellige_shirt.png,,,,,0.0,0
+22,Elegant Nilfgaardian Shoes,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/elegant_nilfgaardian_shoes.png,images\armors\elegant_nilfgaardian_shoes.png,,,,,0.0,0
+23,Enhanced Feline Armor,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Enhanced Feline armor.png,images\armors\enhanced_feline_armor.png,Chest,Crafted,95-116,"+10% critical hit chance, +25% critical hit damage",8.0,1900
+24,Enhanced Legendary Ursine Armor,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Enhanced legendary Ursine armor.png,images\armors\enhanced_legendary_ursine_armor.png,,,,,0.0,0
+25,Enhanced Feline Gauntlets,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/enhanced_feline_gauntlets.png,images\armors\enhanced_feline_gauntlets.png,,,,,0.0,0
+26,Enhanced Legendary Griffin Gauntlets,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/enhanced_legendary_griffin_gauntlets.png,images\armors\enhanced_legendary_griffin_gauntlets.png,,,,,0.0,0
+27,Enhanced Ursine Armor,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/enhanced_ursine_armor.png,images\armors\enhanced_ursine_armor.png,Chest,Crafted,130-159,+5% attack power per active Ursine piece,11.0,2600
+28,Eternal Fire Executioner'S Armor,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Eternal Fire executioner's armor.png,images\armors\eternal_fire_executioner's_armor.png,,,,,0.0,0
+29,Eternal Fire Executioner's Armor,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Eternal_Fire_executioner_armor.png,images\armors\eternal_fire_executioner_armor.png,,,,,0.0,0
+30,Feline Trousers,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/feline_trousers.png,images\armors\feline_trousers.png,,,,,0.0,0
+31,Freya'S Warriors' Armor,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Freya's Warriors' armor.png,images\armors\freya's_warriors'_armor.png,,,,,0.0,0
+32,Freya's Warriors' Armor,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Freya_Warriors_armor.png,images\armors\freya_warriors_armor.png,Chest,Common,80-98,,9.0,700
+33,Great Sun Armor,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Great Sun armor.png,images\armors\great_sun_armor.png,,,,,0.0,0
+34,Griffin Boots,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Griffin boots.png,images\armors\griffin_boots.png,Boots,Crafted,40-49,+10% sign intensity per active Griffin set piece,3.0,830
+35,Griffin Armor,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/griffin_armor.png,images\armors\griffin_armor.png,Chest,Crafted,110-134,+20% sign intensity per active Griffin set piece,9.5,2200
+36,Griffin Trousers,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/griffin_trousers.png,images\armors\griffin_trousers.png,,,,,0.0,0
+37,Guardsman'S Boots (Master),https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Guardsman's boots (master).png,images\armors\guardsman's_boots_(master).png,,,,,0.0,0
+38,Guardsman's Boots,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/guardsman_boots.png,images\armors\guardsman_boots.png,,,,,0.0,0
+39,Hunting Boots,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/hunting_boots.png,images\armors\hunting_boots.png,,,,,0.0,0
+40,Hunting Gauntlets,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/hunting_gauntlets.png,images\armors\hunting_gauntlets.png,,,,,0.0,0
+41,Hunting Trousers,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/hunting_trousers.png,images\armors\hunting_trousers.png,,,,,0.0,0
+42,Impera Brigade Armor,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Impera Brigade armor.png,images\armors\impera_brigade_armor.png,Chest,Common,90-110,,9.0,800
+43,Knight Gauntlets,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/knight_gauntlets.png,images\armors\knight_gauntlets.png,,,,,0.0,0
+44,Legendary Griffin Armor,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Legendary Griffin armor.png,images\armors\legendary_griffin_armor.png,Chest,Crafted,125-153,+20% sign intensity per active Griffin set piece,9.5,3000
+45,Legendary Griffin Gauntlets,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/legendary_griffin_gauntlets.png,images\armors\legendary_griffin_gauntlets.png,,,,,0.0,0
+46,Lyrian Hardened Leather Trousers,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/lyrian_hardened_leather_trousers.png,images\armors\lyrian_hardened_leather_trousers.png,,,,,0.0,0
+47,Mag Deira Cuirass,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Mag Deira cuirass.png,images\armors\mag_deira_cuirass.png,,,,,0.0,0
+48,Mahakaman Heavy Armor,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Mahakaman heavy armor.png,images\armors\mahakaman_heavy_armor.png,Chest,Common,105-128,,12.0,1100
+49,Mahakaman Trousers,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/mahakaman_trousers.png,images\armors\mahakaman_trousers.png,,,,,0.0,0
+50,Mastercrafted Griffin Trousers,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/mastercrafted_griffin_trousers.png,images\armors\mastercrafted_griffin_trousers.png,,,,,0.0,0
+51,Nekker Hide Boots,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Nekker hide boots.png,images\armors\nekker_hide_boots.png,,,,,0.0,0
+52,Nilfgaardian Gauntlets,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/nilfgaardian_gauntlets.png,images\armors\nilfgaardian_gauntlets.png,,,,,0.0,0
+53,Nilfgaardian Guardsmen Gauntlets,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/nilfgaardian_gaurdsmen_gauntlets.png,images\armors\nilfgaardian_gaurdsmen_gauntlets.png,,,,,0.0,0
+54,Nilfgaardian Trousers,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/nilfgaardian_trousers.png,images\armors\nilfgaardian_trousers.png,,,,,0.0,0
+55,Nilfgaardian Fancy Trousers,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/nilfgaardian_trousers_fancy.png,images\armors\nilfgaardian_trousers_fancy.png,,,,,0.0,0
+56,Oathbreaker Armor,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Oathbreaker armor.png,images\armors\oathbreaker_armor.png,Chest,Common,80-98,,8.5,700
+57,Radovid'S Slippers,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/radovid's slippers.png,images\armors\radovid's_slippers.png,,,,,0.0,0
+58,Radovid's Slippers,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/radovid_slippers.png,images\armors\radovid_slippers.png,,,,,0.0,0
+59,Reaver'S Boots,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Reaver's boots.png,images\armors\reaver's_boots.png,,,,,0.0,0
+60,Reaver's Boots,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Reaver_boots.png,images\armors\reaver_boots.png,,,,,0.0,0
+61,Salmian Brigandine,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Salmian brigandine.png,images\armors\salmian_brigandine.png,Chest,Common,65-79,,7.5,520
+62,Sapper Trousers,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/sapper_trousers.png,images\armors\sapper_trousers.png,,,,,0.0,0
+63,Shiadhal'S Armor,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Shiadhal's armor.png,images\armors\shiadhal's_armor.png,,,,,0.0,0
+64,Shiadhal's Armor,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/shiadhal_armor.png,images\armors\shiadhal_armor.png,Chest,Relic,110-134,+10% sign intensity,8.0,2800
+65,Skellige Breeches,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/skellige_breeches.png,images\armors\skellige_breeches.png,,,,,0.0,0
+66,Spikeroog Aketon,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Spikeroog aketon.png,images\armors\spikeroog_aketon.png,,,,,0.0,0
+67,Superior Feline Boots,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Superior Feline boots.png,images\armors\superior_feline_boots.png,,,,,0.0,0
+68,Superior Legendary Ursine Armor,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Superior legendary Ursine armor.png,images\armors\superior_legendary_ursine_armor.png,Chest,Crafted,195-238,"+5% attack power, +5 armor per Ursine piece",12.0,4200
+69,Superior Feline Gauntlets,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/superior_feline_gauntlets.png,images\armors\superior_feline_gauntlets.png,,,,,0.0,0
+70,Superior Ursine Armor,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/superior_ursine_armor.png,images\armors\superior_ursine_armor.png,,,,,0.0,0
+71,Temerian Armor,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Temerian armor.png,images\armors\temerian_armor.png,Chest,Common,75-91,,8.5,600
+72,Temerian Boots,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Temerian boots.png,images\armors\temerian_boots.png,,,,,0.0,0
+73,Temerian Boot,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Temerian_boot.png,images\armors\temerian_boot.png,Boots,Common,30-36,,2.5,200
+74,Temerian Gauntlets,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/temerian_gauntlets.png,images\armors\temerian_gauntlets.png,,,,,0.0,0
+75,Temerian Jacket,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/temerian_jacket.png,images\armors\temerian_jacket.png,,,,,0.0,0
+76,Thyssen Armor,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Thyssen armor.png,images\armors\thyssen_armor.png,Chest,Common,100-122,,9.5,1000
+77,Toussaint Knight's Armor,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/toussaint_knights.png,images\armors\toussaint_knights.png,,,,,0.0,0
+78,Tracker'S Boots,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Tracker's boots.png,images\armors\tracker's_boots.png,,,,,0.0,0
+79,Tracker's Boot,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/tracker_boot.png,images\armors\tracker_boot.png,,,,,0.0,0
+80,Tracker's Gauntlets,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/trackers_gauntlets.png,images\armors\trackers_gauntlets.png,,,,,0.0,0
+81,Tracker's Trousers,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/trackers_trousers.png,images\armors\trackers_trousers.png,,,,,0.0,0
+82,Undvik Armor,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Undvik armor.png,images\armors\undvik_armor.png,Chest,Common,85-104,,9.0,750
+83,Undvik Boots,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Undvik boots.png,images\armors\undvik_boots.png,Boots,Common,35-42,,3.0,280
+84,Undvik Chest,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/undvik_chest.png,images\armors\undvik_chest.png,,,,,0.0,0
+85,Undvik Gloves,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/undvik_gloves.png,images\armors\undvik_gloves.png,,,,,0.0,0
+86,Undvik Trousers,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/undvik_trousers.png,images\armors\undvik_trousers.png,,,,,0.0,0
+87,Ursine Boots,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Ursine boots.png,images\armors\ursine_boots.png,,,,,0.0,0
+88,Ursine Gauntlets,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/ursine_gauntlets.png,images\armors\ursine_gauntlets.png,Gauntlets,Crafted,50-61,+5% attack power per active Witcher set piece,2.5,850
+89,Ursine Trousers,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/ursine_trousers.png,images\armors\ursine_trousers.png,Trousers,Crafted,70-85,+5% attack power per active Witcher set piece,5.0,1200
+90,Verden Archer'S Gambeson,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Verden archer's gambeson.png,images\armors\verden_archer's_gambeson.png,,,,,0.0,0
+91,Verden Archer's Gambeson,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Verden_archer_gambeson.png,images\armors\verden_archer_gambeson.png,,,,,0.0,0
+92,Warrior'S Leather Jacket,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Warrior's leather jacket.png,images\armors\warrior's_leather_jacket.png,,,,,0.0,0
+93,Warrior's Leather Jacket,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Warrior_leather_jacket.png,images\armors\warrior_leather_jacket.png,,,,,0.0,0
+94,Witch Hunter'S Armor,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Witch hunter's armor.png,images\armors\witch_hunter's_armor.png,,,,,0.0,0
+95,Witch Hunter's Armor,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Witch_hunter_armor.png,images\armors\witch_hunter_armor.png,Chest,Common,70-85,,8.0,600
+96,Wolf Armor,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/wolf_armor.png,images\armors\wolf_armor.png,,,,,0.0,0
+97,Enhanced Wolf Gauntlets,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/wolf_gauntlets_enhanced.png,images\armors\wolf_gauntlets_enhanced.png,,,,,0.0,0
+98,Enhanced Wolf Trousers,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/wolf_trousers_enhanced.png,images\armors\wolf_trousers_enhanced.png,,,,,0.0,0
+99,Superior Wolf Trousers,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/wolf_trousers_superior.png,images\armors\wolf_trousers_superior.png,,,,,0.0,0
+100,Wolven Armor,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Wolven armor.png,images\armors\wolven_armor.png,Chest,Crafted,120-147,+5% attack power per active Witcher set piece,10.0,2400
+101,Wolven Boots,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Wolven boots.png,images\armors\wolven_boots.png,Boots,Crafted,45-55,+5% attack power per active Witcher set piece,3.5,900
+102,Yennefer's Dress,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/yennefers_dress.png,images\armors\yennefers_dress.png,Chest,Special,5,Suitable for elegant occasions,1.5,50
+103,Zireael Armor,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/armor/Zireael armor.png,images\armors\zireael_armor.png,Chest,Relic,145-177,"+10% critical hit chance, +25% critical hit damage",7.5,4500

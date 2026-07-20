@@ -1,0 +1,71 @@
+id,name,imageUrl,local_image_path,Category,Type,Damage,Effects,Weight,Price
+1,Addan Deith,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/addan_deith.png,images\weapons\addan_deith.png,Relic,Silver Sword,260-318,Poison on hit,1.67,4200
+2,Adversary,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/adversary.png,images\weapons\adversary.png,,,,,0.0,0
+3,Aerondight,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/aerondight.png,images\weapons\aerondight.png,Relic,Silver Sword,330-340,Charges on kill; each charge increases damage,1.67,7300
+4,Ami,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/ami.png,images\weapons\ami.png,,,,,0.0,0
+5,Anathema,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/anathema.png,images\weapons\anathema.png,,,,,0.0,0
+6,Anferthe,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/anferthe.png,images\weapons\anferthe.png,,,,,0.0,0
+7,Angivare,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/angivare.png,images\weapons\angivare.png,,,,,0.0,0
+8,Anth,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/anth.png,images\weapons\anth.png,,,,,0.0,0
+9,Arbitrator,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/arbitrator.png,images\weapons\arbitrator.png,,,,,0.0,0
+10,Ardaenye,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/ardaenye.png,images\weapons\ardaenye.png,,,,,0.0,0
+11,Ashrune,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/ashrune.png,images\weapons\ashrune.png,,,,,0.0,0
+12,Beauclair Steel Sword,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/beauclair_steel_sword.png,images\weapons\beauclair_steel_sword.png,,,,,0.0,0
+13,Blade from the Bits,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/blade_from_the_bits.png,images\weapons\blade_from_the_bits.png,,,,,0.0,0
+14,Blade of Ys,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/blade_of_ys.png,images\weapons\blade_of_ys.png,Relic,Steel Sword,269-329,+2% Adrenaline point gain,1.67,5100
+15,Blave,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/blave.png,images\weapons\blave.png,,,,,0.0,0
+16,Bleidd,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/bleidd.png,images\weapons\bleidd.png,,,,,0.0,0
+17,Breath of the North,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/breath_of_the_north.png,images\weapons\breath_of_the_north.png,,,,,0.0,0
+18,Bremervoord Blade,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/bremervoord_blade.png,images\weapons\bremervoord_blade.png,,,,,0.0,0
+19,Clan Hindar Sword,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/clan_hindar_sword.png,images\weapons\clan_hindar_sword.png,,,,,0.0,0
+20,Crossbow,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/crossbow.png,images\weapons\crossbow.png,Common,Crossbow,15,,1.0,120
+21,Feline Crossbow,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/crossbow_feline.png,images\weapons\crossbow_feline.png,Crafted,Crossbow,40,+15% critical hit chance,0.9,800
+22,Legendary Feline Crossbow,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/crossbow_feline_legend.png,images\weapons\crossbow_feline_legend.png,,,,,0.0,0
+23,Geralt's Crossbow,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/crossbow_geralt.png,images\weapons\crossbow_geralt.png,,,,,0.0,0
+24,Magic Crossbow,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/crossbow_magic.png,images\weapons\crossbow_magic.png,,,,,0.0,0
+25,Master Crossbow,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/crossbow_master.png,images\weapons\crossbow_master.png,,,,,0.0,0
+26,Ravix Crossbow,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/crossbow_ravix.png,images\weapons\crossbow_ravix.png,,,,,0.0,0
+27,Relic Crossbow,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/crossbow_relic.png,images\weapons\crossbow_relic.png,,,,,0.0,0
+28,Skellige Crossbow,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/crossbow_skellige.png,images\weapons\crossbow_skellige.png,,,,,0.0,0
+29,Toussaint Crossbow,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/crossbow_toussaint.png,images\weapons\crossbow_toussaint.png,,,,,0.0,0
+30,Ursine Crossbow,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/crossbow_ursine.png,images\weapons\crossbow_ursine.png,Crafted,Crossbow,60,+50 armor penetration,1.0,1200
+31,Death from Above,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/death_from_above.png,images\weapons\death_from_above.png,,,,,0.0,0
+32,Disglair,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/disglair.png,images\weapons\disglair.png,,,,,0.0,0
+33,Dorian Sword,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/dorian_sword.png,images\weapons\dorian_sword.png,,,,,0.0,0
+34,Dwarven Blade,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/dwarven_blade.png,images\weapons\dwarven_blade.png,,,,,0.0,0
+35,Eirlithrad,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/eirlithrad.png,images\weapons\eirlithrad.png,,,,,0.0,0
+36,Elven Crossbow,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/elven_crossbow.png,images\weapons\elven_crossbow.png,Relic,Crossbow,80,+20% critical hit chance,0.85,2800
+37,Elven Steel Sword,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/elven_steel_sword.png,images\weapons\elven_steel_sword.png,,,,,0.0,0
+38,Faroe Blade,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/faroe_blade.png,images\weapons\faroe_blade.png,,,,,0.0,0
+39,Faustino,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/faustino.png,images\weapons\faustino.png,,,,,0.0,0
+40,Feline Silver Sword,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/feline_silver.png,images\weapons\feline_silver.png,Crafted,Silver Sword,138-168,"+10% critical hit chance, Poison on hit",1.5,1800
+41,Flaming Rose Sword,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/flaming_rose_sword.png,images\weapons\flaming_rose_sword.png,,,,,0.0,0
+42,Forged in Fire,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/forged_in_fire.png,images\weapons\forged_in_fire.png,,,,,0.0,0
+43,Gemmerian Steel Sword,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/gemmerian_steel_sword.png,images\weapons\gemmerian_steel_sword.png,,,,,0.0,0
+44,Gildorf Sword,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/gildorf_sword.png,images\weapons\gildorf_sword.png,,,,,0.0,0
+45,Gnomish Gwyhyr,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/gnomish_gwyhyr.png,images\weapons\gnomish_gwyhyr.png,Relic,Steel Sword,165-202,+10% experience from humans and nonhumans,1.67,3100
+46,Grandmaster Feline Steel Sword,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/grandmaster_feline_steel_sword.png,images\weapons\grandmaster_feline_steel_sword.png,Crafted,Steel Sword,253-309,"+100% critical hit damage, Poison on hit",1.67,3800
+47,Grandmaster Griffin Steel Sword,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/grandmaster_griffin_steel_sword.png,images\weapons\grandmaster_griffin_steel_sword.png,Crafted,Steel Sword,244-298,+200 sign intensity,1.67,3800
+48,Grandmaster Legendary Wolven Silver Sword,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/grandmaster_legend_wolven_silver.png,images\weapons\grandmaster_legend_wolven_silver.png,Crafted,Silver Sword,274-335,"+50 armor penetration, +50% critical hit damage",1.67,3800
+49,Grandmaster Ursine Steel Sword,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/grandmaster_ursine_steel_sword.png,images\weapons\grandmaster_ursine_steel_sword.png,Crafted,Steel Sword,280-342,+5% attack power per active Witcher set piece,1.67,3800
+50,Gvennel,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/gvennel.png,images\weapons\gvennel.png,,,,,0.0,0
+51,Koviri Cutlass,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/koviri_cutlass.png,images\weapons\koviri_cutlass.png,,,,,0.0,0
+52,Mahakaman Steel Sword,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/Mahakaman_steel_sword.png,images\weapons\mahakaman_steel_sword.png,Common,Steel Sword,95-116,,1.65,890
+53,Maribor Sword,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/maribor_sword.png,images\weapons\maribor_sword.png,,,,,0.0,0
+54,Mastercrafted Silver Sword,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/mastercrafted_silver_sword.png,images\weapons\mastercrafted_silver_sword.png,Crafted,Silver Sword,176-215,+35 armor penetration,1.67,2940
+55,Melltith,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/melltith.png,images\weapons\melltith.png,,,,,0.0,0
+56,Ofieri Crossbow,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/ofieri_crossbow.png,images\weapons\ofieri_crossbow.png,Relic,Crossbow,75,+25% damage to humans,0.9,2200
+57,Ofieri Decorated Saber,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/ofieri_decorated_saber.png,images\weapons\ofieri_decorated_saber.png,,,,,0.0,0
+58,Princess Xenthia's Sword,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/princess_xenthia_sword.png,images\weapons\princess_xenthia_sword.png,,,,,0.0,0
+59,Red Meteorite Steel Sword,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/red_meteorite_steel_sword.png,images\weapons\red_meteorite_steel_sword.png,,,,,0.0,0
+60,Scoia'tael Steel Sword,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/scoiataels_steel_sword.png,images\weapons\scoiataels_steel_sword.png,,,,,0.0,0
+61,Skellige Longsword,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/Skellige_longsword.png,images\weapons\skellige_longsword.png,Common,Steel Sword,132-161,,1.7,1100
+62,Steiger,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/steiger.png,images\weapons\steiger.png,,,,,0.0,0
+63,Striga Sword,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/striga_sword.png,images\weapons\striga_sword.png,,,,,0.0,0
+64,Sword of Geralt of Rivia,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/sword_geralt_of_rivia.png,images\weapons\sword_geralt_of_rivia.png,,,,,0.0,0
+65,Teigr,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/Teigr.png,images\weapons\teigr.png,,,,,0.0,0
+66,Toussaint Knight Steel Sword,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/toussaint_knight_steel_sword.png,images\weapons\toussaint_knight_steel_sword.png,Crafted,Steel Sword,240-294,+10% bonus experience from humans,1.67,2760
+67,Viper Silver Sword,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/viper_silver.png,images\weapons\viper_silver.png,Relic,Silver Sword,107-131,"+10% critical hit chance, +25% critical hit damage",1.59,882
+68,Viper Steel Sword,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/viper_steel_sword.png,images\weapons\viper_steel_sword.png,Relic,Steel Sword,107-131,"+10% critical hit chance, +25% critical hit damage",1.59,882
+69,Wolven Silver Sword,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/wolven_silver_sword.png,images\weapons\wolven_silver_sword.png,Crafted,Silver Sword,160-196,+5% attack power per active Witcher set piece,1.6,2400
+70,Zireael,https://raw.githubusercontent.com/diwashrestha/WitcherAPI/master/image/weapons/zireael.png,images\weapons\zireael.png,Relic,Steel Sword,249-305,+10% critical hit chance,1.67,6800
