@@ -136,7 +136,9 @@ def vcount(s,col="Value"):
 
 def open_img(path):
     if not path or (isinstance(path,float) and np.isnan(path)): return None
-    try: return Image.open(str(path))
+    try:
+        # Normalize Windows backslashes → forward slashes (required on Linux/Streamlit Cloud)
+        return Image.open(str(path).replace("\\", "/"))
     except Exception: return None
 
 def gallery(df,img_col="local_image_path",name_col="name",sub_col=None,n_cols=5,page_size=25,key="gal"):
