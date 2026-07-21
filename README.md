@@ -101,7 +101,7 @@ Open **http://localhost:8501** in your browser.
 
 Deployed on **Streamlit Community Cloud** (free):
 
-👉 **[Launch App]([https://hakkache-witcher3-compendium.streamlit.app](https://witcher3-compendium-zg6i3tppskqdzus7tbfmn4.streamlit.app/))** *(link active after deployment)*
+👉 **[Launch App]([https://hakkache-witcher3-compendium.streamlit.app](https://witcher3-compendium-zg6i3tppskqdzus7tbfmn4.streamlit.app/]))** *(link active after deployment)*
 
 ---
 
